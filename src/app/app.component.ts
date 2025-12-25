@@ -10,6 +10,7 @@ export class AppComponent  {
 
    searchValue:string = '';
   secondValue:string = '';
+  ThirdValue:string = '';
 
   onFirstSearch(ele: HTMLInputElement){
     this.searchValue = ele.value;
@@ -18,6 +19,11 @@ export class AppComponent  {
   onSecondSearch(ele: HTMLInputElement){
     this.secondValue = ele.value;
   }
+
+  onThirdSearch(ele: HTMLInputElement){
+    this.ThirdValue = ele.value;
+  }
+
   // secondValue : string;
   // // isFormValid2 : boolean = false;
   // isFormValid : boolean = false;

@@ -1,0 +1,50 @@
+.container {
+  margin-top: 40px;
+}
+
+.card {
+  border-radius: 8px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.1);
+}
+
+.table {
+  margin: 0;
+
+  td {
+    vertical-align: middle;
+    font-size: 18px;
+    font-weight: 500;
+    border: none;
+  }
+}
+
+.fa {
+  font-size: 20px;
+}
+
+.fa-pen {
+  margin-right: 10px;
+}
+
+input.form-control {
+  height: 45px;
+  font-size: 18px;
+}
+
+button {
+  font-size: 16px;
+  padding: 8px 25px;
+}
+.small-btn {
+  min-width: 36px;
+  height: 36px;
+  padding: 0;
+}
+
+.circle-btn {
+  border-radius: 50%;
+}
+
+.table td {
+  vertical-align: middle;
+}
