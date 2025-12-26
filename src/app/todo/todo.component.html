@@ -5,17 +5,19 @@
   <div class="row">
 
     <div class="col-md-6">
+      
       <label>Todo Item</label>
+      <hr>
       <input [(ngModel)]="todoItem" class="form-control">
-
+      <hr>
       <button (click)="addTodo()"  mat-raised-button color="primary" class="mt-3">
         {{ editIndex === -1 ? 'Add Todo' : 'Update Todo' }}
       </button>
     </div>
-
+    
     <div class="col-md-6">
       <div class="card p-3">
-
+        <hr>
 <table class="table">
   <tr *ngFor="let t of todos; let i = index">
     <td>{{ t }}</td>
@@ -35,6 +37,7 @@
   </tr>
 </table>
 
+<hr>
 
       </div>
     </div>
